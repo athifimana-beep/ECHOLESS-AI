@@ -119,9 +119,7 @@ footer{text-align:center;padding:35px 15px;color:#77829e;font-size:12px}
   <textarea id="problem"
   placeholder="Describe a problem affecting your community or the world..."></textarea>
 
-  <button onclick="analyze();">
-  Analyze Problem →
-  </button>
+  <button type="button" id="analyzeBtn" onclick="analyze()">Analyze Problem →</button>
 
   <div class="result" id="result">
     <h3>✦ Initial Problem Analysis</h3>
@@ -182,7 +180,7 @@ footer{text-align:center;padding:35px 15px;color:#77829e;font-size:12px}
 async function analyze() {
   const problem = document.getElementById("problem").value.trim();
   const result = document.getElementById("result");
-  const button = document.querySelector('#discover button[onclick="analyze()"]');
+  const button = document.getElementById("analyzeBtn");
 
   if (problem.length < 10) {
     alert("Please describe the problem in at least 10 characters.");

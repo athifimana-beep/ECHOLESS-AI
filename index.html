@@ -182,7 +182,7 @@ footer{text-align:center;padding:35px 15px;color:#77829e;font-size:12px}
 async function analyze() {
   const problem = document.getElementById("problem").value.trim();
   const result = document.getElementById("result");
-  const button = document.querySelector("#discover button");
+  const button = document.querySelector('#discover button[onclick="analyze()"]');
 
   if (problem.length < 10) {
     alert("Please describe the problem in at least 10 characters.");

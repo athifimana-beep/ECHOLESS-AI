@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b18">
+<title>ECHOLESS AI | Discover Beyond the Visible</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:Arial,sans-serif;
+  background:#080b18;color:#f5f7ff;
+  min-height:100vh;
+}
+header{
+  display:flex;justify-content:space-between;
+  align-items:center;padding:20px 6%;
+  border-bottom:1px solid #252b40;
+}
+.logo{font-size:23px;font-weight:800;letter-spacing:2px}
+.logo span{color:#8b7cff}
+nav a{color:#aab2ca;text-decoration:none;margin-left:20px;font-size:13px}
+.hero{text-align:center;padding:75px 20px 45px}
+.tag{
+  display:inline-block;padding:9px 15px;
+  border:1px solid #5143a5;border-radius:30px;
+  color:#b7aaff;font-size:12px;margin-bottom:25px;
+}
+h1{font-size:clamp(37px,8vw,66px);line-height:1.12}
+h1 span{
+  background:linear-gradient(90deg,#9c8aff,#49d9ed);
+  -webkit-background-clip:text;color:transparent;
+}
+.hero p{
+  color:#a8b0c7;max-width:600px;
+  margin:20px auto;line-height:1.8;
+}
+.container{max-width:1000px;margin:auto;padding:20px}
+.panel{
+  background:#11182b;border:1px solid #293450;
+  border-radius:18px;padding:25px;margin-bottom:22px;
+}
+.panel h2{font-size:20px;margin-bottom:12px}
+.muted{color:#9ba8c4;font-size:13px;line-height:1.7}
+textarea{
+  width:100%;height:125px;margin:20px 0;
+  padding:16px;border-radius:12px;
+  background:#080e1d;border:1px solid #34405d;
+  color:white;font-size:15px;resize:vertical;
+}
+button{
+  border:0;border-radius:10px;padding:14px 22px;
+  background:linear-gradient(100deg,#7866ff,#19bcd2);
+  color:white;font-weight:bold;font-size:14px;
+  cursor:pointer;
+}
+button:active{transform:scale(.98)}
+.result{display:none;margin-top:22px}
+.result h3{color:#8fddff;margin-bottom:12px}
+.result p{color:#d0d7e9;line-height:1.8;margin-bottom:12px}
+.grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:15px;margin:25px 0;
+}
+.stat{
+  background:#11182b;border:1px solid #293450;
+  padding:20px;border-radius:14px;
+}
+.stat strong{display:block;font-size:25px;color:#8e83ff}
+.stat small{color:#aab2ca}
+.feature{
+  padding:18px 0;border-bottom:1px solid #293450;
+}
+.feature:last-child{border:0}
+.feature h3{font-size:16px;margin-bottom:8px;color:#c3bbff}
+footer{text-align:center;padding:35px 15px;color:#77829e;font-size:12px}
+@media(max-width:600px){
+  header{padding:17px 5%}
+  nav a{margin-left:9px;font-size:11px}
+  .hero{padding-top:55px}
+  .grid{grid-template-columns:1fr}
+  .panel{padding:19px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">ECHOLESS<span> AI</span></div>
+  <nav>
+    <a href="#discover">Discover</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="tag">✦ A NEW APPROACH TO GLOBAL PROBLEM SOLVING</div>
+  <h1>Discover Beyond<br><span>What We See.</span></h1>
+  <p>
+    Explore hidden connections, understand complex
+    challenges and discover innovative solutions
+    through artificial intelligence.
+  </p>
+  <button onclick="document.getElementById('discover').scrollIntoView({behavior:'smooth'})">
+    Explore Intelligence ↓
+  </button>
+</section>
+
+<main class="container">
+
+<section class="panel" id="discover">
+  <h2>◈ Problem Discovery Center</h2>
+  <p class="muted">
+    Describe a real-world problem you want to understand.
+    Our prototype will organize an initial analysis.
+  </p>
+
+  <textarea id="problem"
+  placeholder="Describe a problem affecting your community or the world..."></textarea>
+
+  <button onclick="analyze()">Analyze Problem →</button>
+
+  <div class="result" id="result">
+    <h3>✦ Initial Problem Analysis</h3>
+    <p><b>Problem:</b> <span id="problemText"></span></p>
+    <p><b>Potential impact:</b> <span id="impact"></span></p>
+    <p><b>Suggested approach:</b> <span id="solution"></span></p>
+    <p><b>Next step:</b> <span id="next"></span></p>
+    <p class="muted">Prototype analysis only — not verified live AI output.</p>
+  </div>
+</section>
+
+<div class="grid">
+  <div class="stat">
+    <strong>01</strong>
+    <small>Problem Discovery</small>
+  </div>
+  <div class="stat">
+    <strong>02</strong>
+    <small>Impact Exploration</small>
+  </div>
+  <div class="stat">
+    <strong>03</strong>
+    <small>Solution Innovation</small>
+  </div>
+</div>
+
+<section class="panel" id="about">
+  <h2>◈ Our Intelligence Framework</h2>
+
+  <div class="feature">
+    <h3>01 — Hidden Connection Discovery</h3>
+    <p class="muted">Explore relationships between seemingly unrelated problems.</p>
+  </div>
+
+  <div class="feature">
+    <h3>02 — Future Impact Exploration</h3>
+    <p class="muted">Explore possible consequences of unresolved challenges.</p>
+  </div>
+
+  <div class="feature">
+    <h3>03 — Innovation Laboratory</h3>
+    <p class="muted">Develop and evaluate new approaches to solving problems.</p>
+  </div>
+
+  <div class="feature">
+    <h3>04 — Evidence Verification</h3>
+    <p class="muted">Separate verified evidence from assumptions and predictions.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  ECHOLESS AI © 2026<br>
+  Discover Beyond the Visible.
+</footer>
+
+<script>
+function analyze(){
+  const problem=document.getElementById("problem").value.trim();
+
+  if(problem.length<10){
+    alert("Please describe the problem in at least 10 characters.");
+    return;
+  }
+
+  document.getElementById("problemText").textContent=problem;
+  document.getElementById("impact").textContent=
+    "The problem may affect individuals, communities or connected services. Further evidence is needed to assess its scale.";
+
+  document.getElementById("solution").textContent=
+    "Collect reliable information, identify root causes and compare possible solutions with their costs and benefits.";
+
+  document.getElementById("next").textContent=
+    "Gather local evidence and validate the proposed approach with relevant experts or community members.";
+
+  document.getElementById("result").style.display="block";
+  document.getElementById("result").scrollIntoView({behavior:"smooth"});
+}
+</script>
+</body>
+</html>
